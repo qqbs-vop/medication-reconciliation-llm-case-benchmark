@@ -7,21 +7,26 @@ conditions using DeepSeek V4 Pro, Claude Sonnet 5.5, and GPT-6.1 Sol.
 
 ## Release scope
 
-The public subset contains 113 cases with source articles recorded and verified
-as CC BY. It contains 339 case-and-condition prompts and 1,017 model answers
+The public subset contains 114 cases with source articles recorded and verified
+as CC BY. It contains 342 case-and-condition prompts and 1,026 model answers
 (nine answers per case). The full study cohort consisted of 180 cases. The
-public subset contains 54 cases from PMC-Patients, 40 from MultiCaRe, and 19
+public subset contains 54 cases from PMC-Patients, 41 from MultiCaRe, and 19
 from MedCaseReasoning. The license-based selection may differ from the full
 cohort in case and disease composition.
+
+The remaining 66 study cases have a source-only index containing case IDs,
+original article links, and source license labels. This index publishes no
+case text or linked model answers for those cases.
 
 Each line of a JSONL file is a UTF-8 JSON object.
 
 | File | Rows | Contents |
 |---|---:|---|
-| `case_attribution.jsonl` | 113 | Case ID, original dataset and record ID, article title and authors, PMCID, applicable CC BY version, copyright notice when present, and change notice. |
-| `case_inputs.jsonl` | 339 | Frozen English system and user messages, case ID, condition, and input digests. |
-| `model_responses.jsonl` | 1,017 | Archived English visible answer, case ID, condition, model, replicate, and digests. |
-| `SHA256SUMS` | 4 | SHA-256 checksums for the README and three JSONL files. |
+| `case_attribution.jsonl` | 114 | Case ID, original dataset and record ID, article title and authors, PMCID, applicable CC BY version, copyright notice when present, and change notice. |
+| `case_inputs.jsonl` | 342 | Frozen English system and user messages, case ID, condition, and input digests. |
+| `model_responses.jsonl` | 1,026 | Archived English visible answer, case ID, condition, model, replicate, and digests. |
+| `case_source_index.jsonl` | 66 | Case ID, original article URL, and source license for each case outside the public text subset. |
+| `SHA256SUMS` | 5 | SHA-256 checksums for the README and four JSONL files. |
 
 ## Conditions and joins
 
